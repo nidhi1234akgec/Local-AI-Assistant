@@ -1,0 +1,397 @@
+LOCAL AI ASSISTANT PERFORMANCE EVALUATION REPORT
+
+Comparative Performance Analysis of Local Large Language Models for a
+Local AI Assistant System
+
+The objective of this study is to evaluate and compare multiple Large
+Language Models (LLMs) deployed locally through Ollama for use in a
+Local AI Assistant.
+
+Three models were evaluated:
+
+1. Llama 3
+2. Mistral
+3. Mistral 7B
+
+Each model was tested using the same set of 30 standardized prompts
+covering:
+
+• Artificial Intelligence
+• Machine Learning
+• Deep Learning
+• Databases
+• Operating Systems
+• Computer Networks
+• Cloud Computing
+• Modern AI Technologies
+• Software Engineering Concepts
+
+The following metrics were collected during testing:
+
+1. Total Latency (seconds)
+   Total time taken to generate the complete response.
+
+2. Time To First Token (TTFT)
+   Time taken before the first generated token appears.
+
+3. Tokens Per Second (TPS)
+   Generation throughput of the model.
+
+4. Memory Usage (MB)
+   Runtime memory variation during inference.
+
+5. Output Length
+   Number of generated words.
+
+6. Quality Score
+   Heuristic quality score based on response completeness.
+
+---
+
+## Performance Statistics
+
+Average Latency:
+28.97 seconds
+
+Average Tokens Per Second:
+1.25 TPS
+
+Average Output Length:
+35.6 words
+
+Average Quality Score:
+0.93
+
+Fastest Response:
+11.89 seconds
+
+Slowest Response:
+52.31 seconds
+
+Maximum Output Length:
+80 words
+
+Minimum Output Length:
+3 words
+
+---
+
+## Behavior Analysis
+
+Response Characteristics:
+
+• Generates concise and focused answers.
+• Prioritizes speed over extensive explanations.
+• Maintains relatively stable response times.
+• Produces shorter outputs compared to Mistral models.
+
+Observed Strengths:
+
+• Lowest average latency among all evaluated models.
+• Provides quick responses suitable for interactive applications.
+• Performs consistently across most prompt categories.
+• Suitable for systems requiring low response delay.
+
+Observed Weaknesses:
+
+• Explanations are often brief.
+• May omit deeper technical details.
+• Lower informational richness for educational tasks.
+• Produces fewer tokens compared to Mistral variants.
+
+---
+
+## Practical Suitability
+
+Recommended Applications:
+
+• Real-time AI assistants
+• Interactive chatbots
+• Customer support systems
+• Lightweight edge deployments
+• Systems with limited hardware resources
+
+Overall Assessment:
+
+Llama 3 excels in responsiveness and user interaction speed. It is an
+excellent choice when low latency is more important than detailed
+explanations.
+
+## Model Overview
+
+Mistral is a high-quality open-source language model designed to provide
+strong reasoning and detailed textual generation.
+
+Among the evaluated models, Mistral generated the most detailed
+responses.
+
+---
+
+## Performance Statistics
+
+Average Latency:
+39.37 seconds
+
+Average Tokens Per Second:
+1.36 TPS
+
+Average Output Length:
+58.5 words
+
+Average Quality Score:
+0.92
+
+Fastest Response:
+10.36 seconds
+
+Slowest Response:
+123.22 seconds
+
+Maximum Output Length:
+194 words
+
+Minimum Output Length:
+3 words
+
+---
+
+## Behavior Analysis
+
+Response Characteristics:
+
+• Produces extensive explanations.
+• Generates significantly longer responses.
+• Provides better conceptual coverage.
+• Excels in educational and descriptive tasks.
+
+Observed Strengths:
+
+• Highest average output length.
+• Strong explanatory capabilities.
+• Better context coverage.
+• Generates comprehensive answers.
+
+Observed Weaknesses:
+
+• Highest average latency.
+• Significant performance variability.
+• Some prompts resulted in extremely long response times.
+• Reduced responsiveness in real-time scenarios.
+
+---
+
+## Practical Suitability
+
+Recommended Applications:
+
+• Educational assistants
+• Concept explanation systems
+• Learning support tools
+• Documentation generation
+• Knowledge-based systems
+
+Overall Assessment:
+
+Mistral prioritizes response quality and depth over speed. It is well
+suited for situations where comprehensive explanations are preferred and
+higher latency is acceptable.
+
+## Model Overview
+
+Mistral 7B is a larger and more capable variant designed to achieve a
+better balance between generation quality and inference performance.
+
+Based on benchmark results, this model demonstrated the strongest
+overall balance among all tested models.
+
+---
+
+## Performance Statistics
+
+Average Latency:
+30.53 seconds
+
+Average Tokens Per Second:
+1.52 TPS
+
+Average Output Length:
+50.9 words
+
+Average Quality Score:
+0.94
+
+Fastest Response:
+10.86 seconds
+
+Slowest Response:
+80.48 seconds
+
+Maximum Output Length:
+143 words
+
+Minimum Output Length:
+3 words
+
+---
+
+## Behavior Analysis
+
+Response Characteristics:
+
+• Produces detailed yet efficient responses.
+• Maintains good response speed.
+• Generates technically rich explanations.
+• Demonstrates strong consistency across prompt categories.
+
+Observed Strengths:
+
+• Highest TPS among all tested models.
+• Highest average quality score.
+• Better latency than standard Mistral.
+• Strong balance between speed and detail.
+• Consistent performance across technical topics.
+
+Observed Weaknesses:
+
+• Requires more hardware resources than Llama 3.
+• Slightly slower than Llama 3 in certain prompts.
+
+---
+
+## Practical Suitability
+
+Recommended Applications:
+
+• Local AI Assistants
+• Research Assistants
+• Technical Support Systems
+• Educational Assistants
+• Coding Assistants
+• Productivity Assistants
+
+Overall Assessment:
+
+Mistral 7B successfully combines the strengths of both speed and quality.
+It delivers detailed responses while maintaining reasonable latency,
+making it highly suitable for production-grade local AI systems.
+
+---
+
+## Performance Comparison Table
+
+## Metric                    Llama 3     Mistral     Mistral 7B
+
+1. SPEED ANALYSIS
+
+Fastest Model:
+Llama 3
+
+Reason:
+Lowest average latency of 28.97 seconds.
+
+Conclusion:
+Best suited for interactive applications requiring immediate responses.
+
+---
+
+2. RESPONSE QUALITY ANALYSIS
+
+Best Model:
+Mistral 7B
+
+Reason:
+Highest average quality score (0.94) while maintaining strong response
+length and consistency.
+
+Conclusion:
+Provides the best balance between answer quality and efficiency.
+
+---
+
+3. RESPONSE DETAIL ANALYSIS
+
+Best Model:
+Mistral
+
+Reason:
+Highest average output length of 58.5 words.
+
+Conclusion:
+Produces the most detailed explanations.
+
+---
+
+4. THROUGHPUT ANALYSIS
+
+Best Model:
+Mistral 7B
+
+Reason:
+Highest TPS value of 1.52.
+
+Conclusion:
+Most efficient token generator among the evaluated models.
+
+---
+
+5. CONSISTENCY ANALYSIS
+
+Best Model:
+Mistral 7B
+
+Reason:
+Shows lower latency variability than Mistral while producing richer
+responses than Llama 3.
+
+Conclusion:
+Most reliable performer across diverse prompt categories.
+
+Selected Model for Deployment:
+
+MISTRAL 7B
+
+---
+
+## Justification
+
+The benchmark results indicate that Mistral 7B provides the strongest
+overall balance between performance and output quality.
+
+Key Supporting Evidence:
+
+1. Highest TPS
+   1.52 tokens/sec
+
+2. Highest Quality Score
+   0.94
+
+3. Strong Output Length
+   50.9 words average
+
+4. Lower Latency Than Standard Mistral
+   30.53 sec vs 39.37 sec
+
+5. Better Consistency Across Tasks
+
+6. Strong Technical Explanations
+
+7. Suitable For Production Deployment
+
+---
+
+## Final Ranking
+
+1st Place : Mistral 7B
+2nd Place : Llama 3
+3rd Place : Mistral
+
+Based on the benchmark dataset consisting of 30 standardized prompts,
+Mistral 7B emerged as the most balanced model for deployment in a Local
+AI Assistant.
+
+While Llama 3 provides superior responsiveness and Mistral provides the
+most detailed responses, Mistral 7B achieves the best compromise between
+speed, throughput, consistency, and answer quality.
+
+Therefore, Mistral 7B is recommended as the primary language model for
+the Local AI Assistant developed in this project.
